@@ -69,7 +69,7 @@ python -m venv .venv
 
 Windows PowerShell:
 
-```powershell
+```
 .venv\Scripts\Activate.ps1
 ```
 
@@ -155,6 +155,8 @@ The seat deduction and reservation creation are performed inside a database tran
 ## Testing
 
 The API was tested using Postman.
+
+Screenshots demonstrating the API functionality are available in the screenshots/ directory.
 
 Test scenarios include:
 
